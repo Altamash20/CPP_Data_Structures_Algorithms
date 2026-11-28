@@ -9,7 +9,7 @@ using namespace std;
 // }
 
 void changeA(int *ptr) {  // pass by reference. Change reflect in main function
-    *ptr = 20;
+    *ptr = 20;  // dereferencing first, then updating to 20
 }
 
 

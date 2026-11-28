@@ -12,11 +12,17 @@ int main() {
     int largest = INT_MIN;
     
     for (int i=0; i<size; i++) {
-        // if(nums[i] < smallest) {
-        //     smallest = nums[i];
-        // }
-        smallest = min(nums[i], smallest); // alternative logic of if statement
-        largest = max(nums[i], largest);
+        if(nums[i] < smallest) {
+            smallest = nums[i];
+        }
+        // return smallest; // returning a value here will not execute further code
+
+        if(nums[i] > largest) {
+            largest = nums[i];
+        }
+        // return largest; // returning a value here will not execute further code
+        // smallest = min(nums[i], smallest); // alternative logic of if statement
+        // largest = max(nums[i], largest);
     }
 
     cout << "smallest = " << smallest << endl;
