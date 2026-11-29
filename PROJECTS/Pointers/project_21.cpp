@@ -8,7 +8,7 @@ int main() {
     int a = 10;
     cout << &a << endl;
 
-    cout << (7&4) << endl; // 111 & 100 -> 100 (i.e., 7 & 4 -> 4)
+    cout << (7&4) << endl; // bitwise operator // 111 & 100 -> 100 (i.e., 7 & 4 -> 4)
 
     return 0;
 }
