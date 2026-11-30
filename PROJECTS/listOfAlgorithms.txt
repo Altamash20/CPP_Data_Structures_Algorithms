@@ -1,0 +1,4 @@
+-> Kadane's Algorithm (Example problem - Max subarray sum)
+-> Binary Search Algorithm
+-> Dutch National Flag (DNF) Algorithm (Example problem - Sorting of 0s, 1s, 2s)
+-> Moore's Algorithm
